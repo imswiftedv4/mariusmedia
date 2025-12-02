@@ -1,0 +1,1 @@
+﻿{ "name":"mariusmedia-adcreative","version":"0.1.0","description":"AdCreativeStudioprototype","scripts":{"start":"npxserve -s . -l5000"},"dependencies":{"html2canvas":"^1.4.1"},"devDependencies":{"serve":"^14.1.2"} }
